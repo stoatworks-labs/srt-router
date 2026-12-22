@@ -173,7 +173,7 @@ persists *routing* but not the set of sources and outputs).
 
 **A source never connects.**
 Almost always a listener/caller mismatch, so check both ends. Then check the port isn't
-firewalled, and that any SRT stream ID or passphrase matches.
+firewalled, and that any SRT stream ID or passphrase matches. On macOS, check the app is on in System Settings > Privacy & Security > Local Network. It asks the first time it opens, and says so at every start if it's off.
 
 **"can't route a X source to a Y output without transcoding".**
 The two payload kinds are incompatible, and the router is refusing to emit something the far

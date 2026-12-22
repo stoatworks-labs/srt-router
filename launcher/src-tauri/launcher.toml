@@ -20,6 +20,11 @@ template = "bin/server-config.toml"
 set_key = "web.bind"
 value = "{host}:{port}"
 
+# Checked at launch; macOS asks the first time.
+[[permission]]
+kind = "local-network"
+why = "Without it, SRT Router cannot receive from or send to SRT devices on your network."
+
 # Palette mirrored from srt-router's web UI (dark slate + periwinkle accent).
 [app.theme]
 bg = "#14161a"
