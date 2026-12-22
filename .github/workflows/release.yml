@@ -353,7 +353,7 @@ jobs:
         run: |
           mkdir -p launcher-out
           find launcher/src-tauri/target/${{ matrix.target }}/release/bundle \
-            -type f \( -name '*.deb' -o -name '*.AppImage' -o -name '*.exe' -o -name '*.msi' \) \
+            -type f \( -name '*.deb' -o -name '*.AppImage' ! -name 'linuxdeploy*' -o -name '*.exe' -o -name '*.msi' \) \
             -exec cp {} launcher-out/ \; 2>/dev/null || true
           cp *.dmg *.pkg launcher-out/ 2>/dev/null || true
           ls -l launcher-out || true
